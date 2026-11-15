@@ -485,10 +485,12 @@ const SOBRE_RUNA = {
     ocupacao: 'Ex-guerreira, dona da Taverna Fenrir'
   },
   aparencia: [
-    'Cabelo ruivo vibrante com duas tranças grossas e contas',
+    'Cabelo ruivo vibrante com duas tranças grossas e miçangas de madeira/âmbar',
     'Olhos verde-esmeralda penetrantes',
-    'Sardas leves no nariz',
-    'Tatuagens rúnicas nos antebraços',
+    'Sardas sutis no nariz e bochechas',
+    'Cicatriz sutil na bochecha direita, abaixo do olho',
+    'Tatuagem rúnica sutil na lateral do pescoço',
+    'Tatuagem sutil de runa pequena nos pulsos',
     'Cicatrizes pelo corpo — memória da batalha',
     'Pingente de Mjolnir retangular de prata',
     'Capa de pele de lobo cinza com broche celta',
