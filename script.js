@@ -164,6 +164,9 @@ const Taverna = (() => {
 
   // NAVEGAÇÃO
   function irParaPortal(id) {
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'page_view', { page_title: 'Sala: ' + id, page_location: window.location.origin + window.location.pathname + '#' + id });
+    }
     const porta = PORTAS.find(p => p.id === id);
     if (!porta) return;
     const menu = $('menuLista');
@@ -431,6 +434,11 @@ const Taverna = (() => {
 
   // MODAL
   function abrirHistoria(id) {
+    if (typeof gtag !== 'undefined') {
+      const cObj = CONTOS.find(c => c.id === id);
+      const tit = cObj ? cObj.titulo : id;
+      gtag('event', 'page_view', { page_title: 'Conto: ' + tit, page_location: window.location.origin + window.location.pathname + '#' + id });
+    }
     const c = CONTOS.find(x => x.id === id);
     if (!c) return;
 
@@ -950,6 +958,9 @@ const Taverna = (() => {
   let chamasIndex = 0;
 
   function abrirMicrocontos() {
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'page_view', { page_title: 'Modal: Dança das Chamas', page_location: window.location.origin + window.location.pathname + '#chamas' });
+    }
     const carrossel = $('chamasCarrossel');
     const bolinhas = $('chamasBolinhas');
     if (!carrossel || typeof MICROCONTOS === 'undefined') return;
@@ -1043,6 +1054,9 @@ const Taverna = (() => {
 
   // HNC
   function abrirHistoriaNaoContada() {
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'page_view', { page_title: 'Modal: A História Não Contada', page_location: window.location.origin + window.location.pathname + '#historia-nao-contada' });
+    }
     const el = $('hncTexto');
     if (el) el.innerHTML = aplicarRunasNoTexto(HISTORIA_NAO_CONTADA.texto);
     renderizarRedes('hncRedes');
@@ -1062,6 +1076,9 @@ const Taverna = (() => {
   let cardAtual = null;
 
   function abrirCard(dados, corSala) {
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'page_view', { page_title: 'Card: ' + (dados.titulo || 'Sem titulo'), page_location: window.location.origin + window.location.pathname + '#card-' + (dados.id || '') });
+    }
     if (!dados) return;
     cardAtual = dados;
 
