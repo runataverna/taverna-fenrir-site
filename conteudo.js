@@ -506,7 +506,6 @@ const SOBRE_RUNA = {
   linkPropaganda: 'https://meli.la/2d46Yr4',
   linkPropagandaTexto: 'Conhecer o pingente da Runa',
   monologo: [
-    { tipo: 'p', texto: 'E não, eu não disse que era quentinho.' },
     { tipo: 'p', texto: 'Antes de eu te contar qualquer coisa, você precisa entender uma coisa: eu não nasci dona de taverna. Eu nasci numa vila pequena, no norte, onde o inverno dura mais que a vida. Tinha pai, tinha mãe, tinha um irmão mais novo que ria de tudo.' },
     { tipo: 'p', texto: 'Um dia, homens com machados e tochas chegaram.' },
     { tipo: 'p', texto: 'Eu não vou te contar os detalhes. Algumas coisas não precisam ser lembradas em voz alta.' },
