@@ -524,7 +524,7 @@ const SOBRE_RUNA = {
     { tipo: 'p', texto: 'Ela nunca explicava duas vezes. Apontava para a madeira, para o céu, para a cicatriz no próprio pulso:' },
     { tipo: 'citacao', texto: '"Lê. Se errares, a floresta corrige."' },
     { tipo: 'p', texto: 'Eu lia. Errava. Era corrigida. Lia de novo.' },
-    { tipo: 'p', texto: 'Quando finalmente encontrei os homens que mataram a minha família, eu tinha vinte e três invernos e uma faca afiada.' },
+    { tipo: 'p', texto: 'Quando finalmente encontrei os homens que mataram a minha família, eu tinha vinte e um invernos e uma faca afiada.' },
     { tipo: 'p', texto: 'Não vou te contar como foi.' },
     { tipo: 'p', texto: 'Só vou te dizer o que senti depois: nada.' },
     { tipo: 'citacao', texto: 'A vingança não devolve os mortos. Ela só ocupa o vazio por um tempo, e depois deixa um vazio maior.' },
