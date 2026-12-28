@@ -460,6 +460,63 @@ Tem coisas que a gente carrega não pelo valor. Carrega pelo peso.`,
     imagens: null, video: null, link: 'https://meli.la/1TCwkER', linkTexto: 'Obter essa relíquia', abas: null, audio: null
   },
   {
+    id: 'yule',
+    foto: 'natal-placeholder-capa.jpg',
+    titulo: 'O Natal que a gente brinda: o Yule na Taverna Fenrir',
+    subtitulo: 'Yule · A festa do meio do inverno',
+    imagemAbertura: 'natal-dentro-da-historia.jpg',
+    propaganda: null,
+    texto: `Véspera. Lá fora, cada casa acende a sua luz.
+
+Nem todo mundo tem casa pra onde voltar.
+
+Eu sei como é. Passei invernos sem ter.
+
+Então senta. Deixa eu te contar como esta época era contada antes de virar cartão e vitrine. No norte, o meio do inverno tinha nome: Yule. E Yule não era noite de presente. Era noite de beber junto.
+
+Um sujeito chamado Snorri Sturluson escreveu isso por volta de mil duzentos e trinta. Séculos depois dos fatos. Saga não é reportagem, é o que sobrou. E é com o que sobrou que eu conto.
+
+Snorri conta que o Yule durava três noites. E que se bebia a ele. "Beber o Yule" — era assim que se dizia.
+
+Brindava-se a Odin, por vitória. Brindava-se a Njord e a Freyr, por boa colheita e por paz. E brindava-se aos mortos.
+
+Aos mortos, principalmente.
+
+Porque no meio do inverno ninguém finge que quem falta não faz falta. Na minha mesa, quem morreu também senta. Ergue a caneca. Diz o nome. Bebe.
+
+Tinha também o juramento. A mão sobre o javali, na frente de todos. A promessa dita em voz alta pro ano que vinha.
+
+Juramento sem testemunha é só vontade. Com a mesa olhando, vira dívida de honra.
+
+E tinha um deus com nome pra esta época. Jólnir. "O do Yule". É um dos muitos nomes de Odin, das listas que sobraram da Edda em prosa e da poesia escáldica.
+
+Mas escuta bem o que as fontes dizem. E o que elas não dizem.
+
+Nenhuma fonte medieval mostra Odin entregando presente, descendo chaminé ou recompensando criança comportada. Isso não existe.
+
+Papai Noel tem outra linhagem, essa documentada: um bispo chamado Nicolau de Mira. Depois virou Sinterklaas. E o trenó com oito renas só aparece fixado em mil oitocentos e vinte e três, do outro lado do oceano.
+
+Oito renas não são as oito pernas de Sleipnir. Isso é invenção moderna, por mais que o feed repita.
+
+O Jólnir das fontes não trazia presente. Recebia brinde.
+
+E tem o rei Haakon, o Bom. Snorri conta isso também. Haakon tentou aproximar o Yule do Natal cristão. Mudou nome, mudou data, mudou dono. Mas a cerveja continuou obrigatória por lei.
+
+Quem tinha terra devia fazer cerveja pra festa. Quem não fazia, pagava multa. Pensa nisso. A festa mudou de nome e de dono. A caneca ninguém conseguiu tirar da mesa.
+
+É por isso que esta porta fica aberta na véspera. Quem chegar cansado, quem chegar sozinho, quem chegar sem presente nenhum — tem fogo, tem caneca quente, tem lugar na mesa.
+
+Aqui dentro ninguém brinda sozinho na noite mais escura do ano. A gente brinda a quem sobreviveu ao inverno que passou. Diz o nome de quem não chegou até aqui. Faz um juramento com a mesa olhando.
+
+Dez noites de inverno depois, a porta continua aberta e o fogo aceso. O inverno continua. A casa também.
+
+E você: quem você queria sentado do outro lado da mesa hoje? E o que você leva deste inverno?
+
+Larga a arma na porta. Entra.`,
+    rodape: 'contado por Runa, atrás do balcão.',
+    imagens: null, video: null, link: null, linkTexto: null, abas: null, audio: null
+  },
+  {
     id: 'chamas',
     foto: 'chamas-capa.webp',
     titulo: 'A Dança das Chamas',
