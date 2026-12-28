@@ -119,7 +119,7 @@ function processar(pasta, config, debugPrimeiro = false) {
       continue;
     }
 
-    g.cards.push({ titulo: p.titulo, subtitulo: p.subtitulo, texto: p.texto, voceSabia: p.voceSabia });
+    g.cards.push({ titulo: p.titulo, foto: p.fm.foto || '', fotoInterna: p.fm.fotoInterna || '', subtitulo: p.subtitulo, texto: p.texto, voceSabia: p.voceSabia });
     ok(`${arq} -> [${g.titulo}] "${p.titulo}"`);
     lidos++;
   }
@@ -148,6 +148,8 @@ function gerar(nomeVar, config, grupos, output) {
     for (const c of g.cards) {
       L.push('        {');
       L.push(`          titulo: ${JSON.stringify(c.titulo)},`);
+      L.push(`          foto: ${JSON.stringify(c.foto)},`);
+      L.push(`          fotoInterna: ${JSON.stringify(c.fotoInterna)},`);
       L.push(`          subtitulo: ${JSON.stringify(c.subtitulo)},`);
       L.push(`          texto: ${JSON.stringify(c.texto)},`);
       L.push(`          voceSabia: ${JSON.stringify(c.voceSabia)}`);
