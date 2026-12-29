@@ -1,10 +1,10 @@
 // GERADO AUTOMATICAMENTE POR build-historias.js
 // NAO EDITAR A MAO.
-// Gerado em: 2026-12-28T23:21:05.247Z
+// Gerado em: 2026-12-29T06:57:40.287Z
 
 const MITOLOGIA = {
   intro: "Yggdrasil, Thor e Fenrir abrem as portas da casa. Novos deuses chegam toda semana.",
-  imagem: "runa-mitologia.jpg",
+  imagem: "runa-contando-deuses.jpg",
   link: "https://meli.la/1oByRB2",
   linkTexto: "Conhecer relíquias dos Deuses",
   grupos: [

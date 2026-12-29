@@ -1,10 +1,10 @@
 // GERADO AUTOMATICAMENTE POR build-historias.js
 // NAO EDITAR A MAO.
-// Gerado em: 2026-12-28T23:21:05.157Z
+// Gerado em: 2026-12-29T06:57:40.187Z
 
 const VIKING = {
   intro: "Um povo novo a cada semana. O norte não cabe num só conto.",
-  imagem: "runa-viking.jpg",
+  imagem: "viking-hero.webp",
   link: "https://meli.la/2YmDDte",
   linkTexto: "Explorar o Universo Viking",
   grupos: [

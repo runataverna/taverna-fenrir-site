@@ -4,7 +4,7 @@
 module.exports = {
   VIKING: {
     intro: 'Um povo novo a cada semana. O norte não cabe num só conto.',
-    imagem: 'runa-viking.jpg',
+    imagem: 'viking-hero.webp',
     link: 'https://meli.la/2YmDDte',
     linkTexto: 'Explorar o Universo Viking',
     grupos: [
@@ -17,7 +17,7 @@ module.exports = {
   },
   MITOLOGIA: {
     intro: 'Yggdrasil, Thor e Fenrir abrem as portas da casa. Novos deuses chegam toda semana.',
-    imagem: 'runa-mitologia.jpg',
+    imagem: 'runa-contando-deuses.jpg',
     link: 'https://meli.la/1oByRB2',
     linkTexto: 'Conhecer relíquias dos Deuses',
     grupos: [
