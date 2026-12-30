@@ -83,21 +83,23 @@
     <!-- HERO -->
     <div class="hero-runa">
       <div class="hero-fallback"></div>
-      <img class="hero-imagem" src="assets/img/runa-guerreira-salao.jpg" alt="Runa, a guerreira da Taverna Fenrir, em postura de combate sobre o gelo com machado em punho">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/img/runa-guerreira-salao.jpg">
+        <img class="hero-imagem" src="assets/img/runa-guerreira-hero-wide.jpg" alt="Runa, a guerreira da Taverna Fenrir, em postura de combate sobre o gelo com machado em punho">
+      </picture>
       <div class="hero-overlay"></div>
       <div class="hero-titulo-slogan">
-        <h1>TAVERNA FENRIR</h1>
+        <h1>TAVERNA<br>FENRIR</h1>
         <p>toda história deixa uma cicatriz</p>
+        <div class="hero-botoes">
+          <a class="hero-btn hero-btn-dourado" href="#gridPortas">EXPLORAR AS PORTAS</a>
+          <button class="hero-btn" onclick="Taverna.irParaPortal('sobre')">CONHEÇA A TAVERNA</button>
+          <button class="hero-btn hero-btn-ouvir" onclick="Taverna.irParaPortal('contos')">OUVIR AS HISTÓRIAS</button>
+        </div>
       </div>
     </div>
 
-    <div class="hero-conteudo-abaixo">
-      <button class="btn-historia" onclick="Taverna.irParaPortal('contos')">
-        <span class="btn-historia-icone">▶</span> OUVIR AS HISTÓRIAS
-      </button>
-      <p class="hero-sub">O fogo está aceso. Escolha uma porta.</p>
-      <div class="setas"><span>⌄</span></div>
-    </div>
+    
 
     <!-- TÍTULO DAS PORTAS -->
     <h2 class="hall-titulo">Nove portas, uma taverna</h2>

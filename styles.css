@@ -217,11 +217,11 @@ button { font-family: inherit; }
 .hero-runa {
   position: relative;
   width: 100%;
-  aspect-ratio: 9 / 16;
-  max-height: 100dvh;
+  min-height: 82dvh;
   overflow: hidden;
-  background: #000;
+  background: #050d14;
 }
+.hero-runa picture { position: absolute; inset: 0; }
 .hero-runa iframe {
   position: absolute; top: 50%; left: 50%;
   width: 100vw; height: 56.25vw;
@@ -235,7 +235,7 @@ button { font-family: inherit; }
 }
 .hero-overlay {
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,.55) 70%, rgba(0,0,0,.9) 100%);
+  background: linear-gradient(to right, rgba(5,13,20,.92) 0%, rgba(5,13,20,.55) 38%, transparent 68%), radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,.35) 75%, rgba(0,0,0,.75) 100%);
   z-index: 1;
 }
 .hero-imagem {
@@ -245,14 +245,12 @@ button { font-family: inherit; }
   z-index: 0;
 }
 .hero-titulo-slogan {
-  position: absolute; left: 50%; bottom: 28px;
-  transform: translateX(-50%);
-  z-index: 2; width: 92%; text-align: center;
-  pointer-events: none;
+  position: absolute; left: 6%; bottom: 12%;
+  z-index: 2; width: min(560px, 88%); text-align: left;
 }
 .hero-titulo-slogan h1 {
   font-family: 'Cinzel', serif;
-  font-size: 2.2rem; letter-spacing: 2px;
+  font-size: clamp(2.6rem, 7vw, 5.2rem); line-height: .95; letter-spacing: 2px;
   color: var(--titulo);
   text-shadow: 0 2px 15px rgba(0,0,0,.95);
   margin: 0;
@@ -261,6 +259,27 @@ button { font-family: inherit; }
   font-style: italic; color: #c9b89a;
   font-size: .95rem; margin-top: 8px;
   text-shadow: 0 2px 8px rgba(0,0,0,.9);
+}
+.hero-botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.hero-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 13px 22px; border-radius: 6px;
+  border: 1px solid rgba(201,162,39,.75);
+  background: rgba(5,13,20,.55); color: #e8d5a0;
+  font-family: 'Cinzel', serif; font-size: .82rem; font-weight: 700;
+  letter-spacing: 1px; text-decoration: none; cursor: pointer;
+}
+.hero-btn-dourado { background: var(--dourado); color: #0a0a0a; }
+@media (max-width: 600px) {
+  .hero-runa { display: flex; flex-direction: column; height: auto; min-height: 0; }
+  .hero-titulo-slogan {
+    position: relative; order: 1; left: auto; bottom: auto;
+    width: 100%; padding: 34px 6% 20px; background: #050d14;
+  }
+  .hero-runa picture { position: relative; order: 2; height: 62dvh; }
+  .hero-overlay { display: none; }
+  .hero-btn { padding: 11px 16px; font-size: .74rem; }
+  .hero-btn-ouvir { padding: 9px 13px; font-size: .68rem; opacity: .9; }
 }
 .hero-citacao {
   position: absolute; top: 90px; left: 50%; transform: translateX(-50%);
