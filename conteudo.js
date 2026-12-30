@@ -56,15 +56,15 @@ const CONFIG = {
 // AS 9 PORTAS DO HALL
 // ============================================================
 const PORTAS = [
-  { id: 'contos',      num: 1, titulo: 'Contos',                    tag: 'Histórias',     desc: 'Noites junto ao fogo: batalhas, juramentos e a caneca que nunca esfria.', video: 'iQ_rePerQKo', duracao: 8000,  img: 'runa-contos.jpg' },
-  { id: 'sobre',       num: 2, titulo: 'Sobre a Runa',              tag: 'Ela mesma',     desc: 'A guerreira que trocou a espada pelo avental — a história completa na voz dela.', video: 's4RftBijF0Q', duracao: 8000,  img: 'runa-retrato.jpg' },
-  { id: 'universo',    num: 3, titulo: 'Universo Viking',           tag: 'Mundo',         desc: 'Rotas, clãs, navios e costumes que moldaram a guerreira taberneira.', video: '1LZkHAPm5GQ', duracao: 13000, img: 'runa-viking.jpg' },
-  { id: 'mitologia',   num: 4, titulo: 'Mitologia Nórdica',         tag: 'Mitos',         desc: 'Yggdrasil, os Nove Mundos, Fenrir e os deuses que observam a taverna.', video: '0Gs4CzPLMwM', duracao: 11000, img: 'runa-mitologia.jpg' },
-  { id: 'aneis',       num: 5, titulo: 'Relíquias da Runa',         tag: 'Relíquias',     desc: 'Peças ligadas às histórias: o pingente da raiz, o ferro do fiorde.', video: 'IIcBnM8ej5o', duracao: 8000,  img: 'reliquias-hero.webp' },
-  { id: 'facas',       num: 6, titulo: 'A Forja da Runa',        tag: 'Do balcão',     desc: 'Ferro batido, fio firme — o kit da taverna.', video: 'WX1lHp6vH1c', duracao: 8000,  img: 'forja-hero.webp' },
-  { id: 'casacos',     num: 7, titulo: 'Peles do Norte',                   tag: 'Vestir',        desc: 'Contra a neve lá fora: camadas quentes com espírito do norte.', video: 'Z38aRgWU9Wg', duracao: 11000, img: 'peles-hero.webp' },
-  { id: 'heavymetal',  num: 8, titulo: 'O Som da Taverna',   tag: 'Som & Vestir',  desc: 'A trilha da casa e as runas para vestir.', video: 'tNiCdJZhIWw', duracao: 8000,  img: 'som-hero.webp' },
-  { id: 'arte',        num: 9, titulo: 'Arte Conceitual',           tag: 'Bastidores',    desc: 'Onde tudo começou. Esboços que nunca entraram nas histórias oficiais.', video: '49CYH2HEyoY', duracao: 12000, img: 'runa-arte.jpg' }
+  { id: 'contos',      num: 1, titulo: 'Contos',                    tag: 'Histórias',     desc: 'Noites junto ao fogo: batalhas, juramentos e a caneca que nunca esfria.', video: 'iQ_rePerQKo', duracao: 8000,  img: 'card-contos.jpg' },
+  { id: 'sobre',       num: 2, titulo: 'Sobre a Runa',              tag: 'Ela mesma',     desc: 'A guerreira que trocou a espada pelo avental — a história completa na voz dela.', video: 's4RftBijF0Q', duracao: 8000,  img: 'card-sobre-runa.jpg' },
+  { id: 'universo',    num: 3, titulo: 'Universo Viking',           tag: 'Mundo',         desc: 'Rotas, clãs, navios e costumes que moldaram a guerreira taberneira.', video: '1LZkHAPm5GQ', duracao: 13000, img: 'card-universo-viking.jpg' },
+  { id: 'mitologia',   num: 4, titulo: 'Mitologia Nórdica',         tag: 'Mitos',         desc: 'Yggdrasil, os Nove Mundos, Fenrir e os deuses que observam a taverna.', video: '0Gs4CzPLMwM', duracao: 11000, img: 'card-mitologia.jpg' },
+  { id: 'aneis',       num: 5, titulo: 'Relíquias da Runa',         tag: 'Relíquias',     desc: 'Peças ligadas às histórias: o pingente da raiz, o ferro do fiorde.', video: 'IIcBnM8ej5o', duracao: 8000,  img: 'card-reliquias.jpg' },
+  { id: 'facas',       num: 6, titulo: 'A Forja da Runa',        tag: 'Do balcão',     desc: 'Ferro batido, fio firme — o kit da taverna.', video: 'WX1lHp6vH1c', duracao: 8000,  img: 'card-forja.jpg' },
+  { id: 'casacos',     num: 7, titulo: 'Peles do Norte',                   tag: 'Vestir',        desc: 'Contra a neve lá fora: camadas quentes com espírito do norte.', video: 'Z38aRgWU9Wg', duracao: 11000, img: 'card-peles.jpg' },
+  { id: 'heavymetal',  num: 8, titulo: 'O Som da Taverna',   tag: 'Som & Vestir',  desc: 'A trilha da casa e as runas para vestir.', video: 'tNiCdJZhIWw', duracao: 8000,  img: 'card-som.jpg' },
+  { id: 'arte',        num: 9, titulo: 'Arte Conceitual',           tag: 'Bastidores',    desc: 'Onde tudo começou. Esboços que nunca entraram nas histórias oficiais.', video: '49CYH2HEyoY', duracao: 12000, img: 'card-arte.jpg' }
 ];
 
 // ============================================================
