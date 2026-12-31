@@ -2194,3 +2194,4 @@ body,#app,.hall{background:#1a120b url('assets/img/textura-madeira-queimada.jpg'
 @media(max-width:600px){.hero-runa{gap:36px}.hero-titulo-slogan{margin:0}.hero-runa video.hero-imagem{margin-top:0}}
 @media(max-width:600px){.hero-runa{gap:22px;padding:14px;background:transparent}.hero-titulo-slogan,.hero-runa video.hero-imagem{border:2px solid rgba(255,140,40,.85);border-radius:14px;box-shadow:0 0 18px rgba(255,110,20,.55),inset 0 0 22px rgba(255,90,0,.25)}}
 .hero-fallback{display:none!important}.hero-runa video.hero-imagem{border:0;box-shadow:none;border-radius:0}@media(max-width:600px){.hero-runa{gap:24px;padding:0;background:transparent}}
+.hero-runa video.hero-imagem{object-position:center top}.hero-titulo-slogan{animation:pulsoChama 2.4s ease-in-out infinite}@keyframes pulsoChama{0%,100%{box-shadow:0 0 14px rgba(255,110,20,.45)}50%{box-shadow:0 0 30px rgba(255,140,40,.9)}}
