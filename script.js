@@ -305,6 +305,8 @@ const Taverna = (() => {
     return html;
   }
 
+  window.aplicarRunasNoTexto = aplicarRunasNoTexto;
+
   // CURTIDAS
   function seedCount(id) {
     let h = 0;
