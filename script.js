@@ -1055,6 +1055,9 @@ const Taverna = (() => {
   }
 
   // HNC
+  let sagaEtapa=0;
+  function tocarSagaAudio(){const a=$('sagaAudio'); if(!a) return; sagaEtapa=1; a.src='assets/audio/card10-eu-disse.mp3'; if(musicaLiberada&&musica()) fadeVolume(musica(),CONFIG.volumes.musicaBaixa); a.onended=()=>{if(sagaEtapa===1){sagaEtapa=2;a.src='assets/audio/card10-nao-conto.mp3';a.play().catch(()=>{});}else{sagaEtapa=0;if(musicaLiberada&&musica()) fadeVolume(musica(),CONFIG.volumes.musicaPadrao);}}; a.play().catch(()=>{});}
+  function pararSagaAudio(){const a=$('sagaAudio'); sagaEtapa=0; if(a){a.pause();a.currentTime=0;a.removeAttribute('src');} if(musicaLiberada&&musica()) fadeVolume(musica(),CONFIG.volumes.musicaPadrao);}
   function abrirHistoriaNaoContada() {
     if (typeof gtag !== 'undefined') {
       gtag('event', 'page_view', { page_title: 'Modal: A História Não Contada', page_location: window.location.origin + window.location.pathname + '#historia-nao-contada' });
@@ -1065,9 +1068,9 @@ const Taverna = (() => {
     atualizarCurtir('hnc', $('acaoCurtirIconeHNC'), $('acaoCurtirHNC'), $('acaoContadorHNC'), $('acaoTextoHNC'));
     const modal = $('modalHNC');
     if (modal) modal.classList.add('active');
-    history.pushState({ hnc: true }, '', '#historia-nao-contada');
+    history.pushState({ hnc: true }, '', '#historia-nao-contada'); tocarSagaAudio();
   }
-  function fecharHNC() {
+  function fecharHNC() { pararSagaAudio();
     const modal = $('modalHNC');
     if (modal) modal.classList.remove('active');
   }
@@ -1306,7 +1309,7 @@ const Taverna = (() => {
 
   // INIT
   function init() {
-    renderizarPortas();
+    renderizarPortas(); const hv=$('heroVideo'); if(hv&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)hv.play().catch(()=>{});else hv.pause();})).observe(hv);}
     renderizarContos();
     renderizarMicrocontos();
     renderizarSobreRuna();

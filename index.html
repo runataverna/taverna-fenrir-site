@@ -83,10 +83,7 @@
     <!-- HERO -->
     <div class="hero-runa">
       <div class="hero-fallback"></div>
-      <picture>
-        <source media="(max-width: 600px)" srcset="assets/img/runa-guerreira-salao.jpg">
-        <img class="hero-imagem" src="assets/img/runa-guerreira-hero-wide.jpg" alt="Runa, a guerreira da Taverna Fenrir, em postura de combate sobre o gelo com machado em punho">
-      </picture>
+      <video id="heroVideo" class="hero-imagem" muted loop playsinline preload="metadata" poster="assets/img/hero-final.jpg"><source src="assets/video/hero-salao.webm" type="video/webm"><source src="assets/video/hero-salao.mp4" type="video/mp4"></video>
       <div class="hero-overlay"></div>
       <div class="hero-titulo-slogan">
         <h1>TAVERNA<br>FENRIR</h1>
@@ -434,7 +431,7 @@
 <!-- ÁUDIOS -->
 <audio id="musicaAmbiente" src="assets/audio/musica-ambiente.mp3" loop preload="auto"></audio>
 <audio id="audioRuna" src="assets/audio/runa-historia-completa-v1.mp3" preload="metadata"></audio>
-<audio id="boasVindas" src="assets/audio/boas-vindas.mp3" preload="auto"></audio>
+<audio id="sagaAudio" preload="metadata"></audio><audio id="boasVindas" src="assets/audio/boas-vindas.mp3" preload="auto"></audio>
 
 <script src="conteudo.js"></script>
 <script src="conteudo-viking.js"></script>
