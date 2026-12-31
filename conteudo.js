@@ -44,7 +44,7 @@ const CONFIG = {
   textos: {
     redesAcima: 'Já faz parte de nossas redes?',
     redesAbaixo: 'Siga nossas redes sociais',
-    historiaNaoContada: 'A HISTÓRIA NÃO CONTADA',
+    historiaNaoContada: 'A SAGA CONTINUA',
     historiaNaoContadaSub: 'NÃO ABRA ESSA PORTA',
     lojasTitulo: 'AS SALAS DA TAVERNA',
     mitologiaIntro: 'Yggdrasil, Thor e Fenrir abrem as portas da casa. Novos deuses chegam toda semana.',
@@ -611,10 +611,10 @@ const SOBRE_RUNA = {
 };
 
 // ============================================================
-// A HISTÓRIA NÃO CONTADA (versão suave, sem spoiler)
+// A SAGA CONTINUA (versão suave, sem spoiler)
 // ============================================================
 const HISTORIA_NAO_CONTADA = {
-  titulo: 'A HISTÓRIA NÃO CONTADA',
+  titulo: 'A SAGA CONTINUA',
   subtitulo: 'NÃO ABRA ESSA PORTA',
   texto: `Todo mundo que senta aqui já ouviu alguma coisa sobre mim.
 

@@ -382,7 +382,7 @@ const Taverna = (() => {
   }
   function compartilharHNC() {
     const url = window.location.origin + window.location.pathname + '#historia-nao-contada';
-    compartilhar('A História Não Contada — Taverna Fenrir', url);
+    compartilhar('A Saga Continua — Taverna Fenrir', url);
   }
   function compartilhar(titulo, url) {
     if (navigator.share) {
