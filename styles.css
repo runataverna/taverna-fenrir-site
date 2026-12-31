@@ -2188,3 +2188,4 @@ body {
 .cabecalho-novo{display:flex;align-items:center;gap:12px;background:#140d08;border-bottom:1px solid rgba(201,162,39,.45);padding:8px 14px}.selo-cabecalho{width:44px;height:44px;border-radius:50%;object-fit:cover}.menu-cabecalho{display:flex;gap:14px;margin-left:auto}.menu-cabecalho button{background:none;border:0;color:#e8d5a0;font-family:Cinzel,serif;letter-spacing:1px}.btn-login-cabecalho{border:1px solid #c9a227!important;padding:6px 12px}@media(max-width:600px){.navbar-brand{font-size:.85rem}.menu-cabecalho{gap:8px}.menu-cabecalho button{font-size:.68rem}}
 .selo-cabecalho{width:72px;height:72px}
 body,#app,.hall{background:#1a120b url('assets/img/textura-madeira-queimada.jpg') center/cover fixed}.cabecalho-novo{background:rgba(20,13,8,.82) url('assets/img/textura-madeira-queimada.jpg') center/cover}
+.hero-titulo-slogan{background:linear-gradient(rgba(5,13,20,.35),rgba(5,13,20,.55)),url('assets/img/aurora-hero.jpg') center/cover!important}
