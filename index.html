@@ -325,6 +325,23 @@ function mostrarSobre(id){document.getElementById('sobreAntessala').style.displa
 function voltarSobre(){document.querySelectorAll('.sobre-sub').forEach(e=>e.style.display='none');document.getElementById('sobreAntessala').style.display='block';window.scrollTo(0,0);}
 </script>
 </section>
+<style>#salaSobreNova .sobre-texto,#salaSobreNova .historia-texto{text-align:justify!important;text-justify:inter-word;hyphens:auto;line-height:1.85}</style>
+<script>
+(function(){
+function acenderSobre(){document.querySelectorAll('#salaSobreNova .sobre-texto,#salaSobreNova .historia-texto').forEach(function(el){if(!el.dataset.acesso&&window.aplicarRunasNoTexto){el.innerHTML=window.aplicarRunasNoTexto(el.innerHTML);el.dataset.acesso='1';}});}
+var antiga=window.mostrarSobre;
+window.mostrarSobre=function(id){if(antiga)antiga(id);acenderSobre();};
+document.addEventListener('DOMContentLoaded',function(){
+  acenderSobre();setTimeout(acenderSobre,600);setTimeout(acenderSobre,1800);
+  document.querySelectorAll('.sobre-sub').forEach(function(art){
+    var voltar=art.querySelector('button[onclick="voltarSobre()"]');
+    if(voltar)art.appendChild(voltar);
+  });
+  var hist=document.querySelector('button[onclick="mostrarSobre('historias')"]');
+  if(hist&&hist.parentElement)hist.parentElement.appendChild(hist);
+});
+})();
+</script>
 <!-- FOOTER GERAL -->
   <footer class="footer-geral" id="footerGeral">
 
