@@ -78,27 +78,49 @@ const CONTOS = [
     subtitulo: 'Abertura · Antes de entrar',
     imagemAbertura: 'abertura-interna.webp',
     propaganda: null,
-    texto: `Se você chegou até aqui, presta atenção numa coisa antes de entrar.
+    texto: `Todo mundo que senta aqui já ouviu alguma coisa sobre mim.
 
-Toda porta de taverna tem marca. A minha tem sete. Eu gravei cada uma à faca, na madeira da soleira, antes de abrir a casa pela primeira vez.
+Vocês sabem da vingança. Da família que enterrei. Do bando do Lobo Cinzento, que me acolheu quando eu não tinha mais ninguém. Do pingente de Mjolnir, que carrego no peito desde o Dia do Trovão. Sabem que troquei a guerra pelo avental, e que essa taverna nasceu de uma escolha.
 
-A primeira é ᛉ Algiz. É a runa da proteção — a mão aberta sobre quem entra. Fica na soleira, virada pra rua. Quem passa por ela não sai do mesmo jeito. Algiz é a runa que eu uso quando alguém chega ferido. E quando alguém chega com medo, também.
+Vocês sabem quase tudo.
 
-A segunda é ᛁ Isa. É a runa do gelo — e do silêncio. Fica no batente esquerdo. Isa não é sobre morte. É sobre a pausa antes da decisão. Quando o mundo trava, é Isa que ensina a esperar.
+Quase.
 
-A terceira é ᚲ Kenaz. É a runa da tocha. Fica acima da lareira, iluminando a casa. Foi a Svala que me ensinou Kenaz. Ela dizia que aprender é acender fogo dentro do peito, e que a gente nunca mais apaga.
+Tem um pedaço no meio. Um pedaço que eu deixo de fora quando alguém me pede pra contar minha história. Não porque é segredo. Porque algumas coisas eu ainda não aprendi a dizer em voz alta.
 
-A quarta é ᚦ Thurisaz. É a runa da batalha — do martelo do Thor. Fica no batente direito, contra quem chega armado. Não é sobre violência. É sobre saber que ninguém aqui levanta a mão contra ninguém.
+Esse pedaço começa no bando.
 
-A quinta é ᚹ Wunjo. É a runa da alegria. Fica no balcão, bem no centro. É a marca da festa, do riso, do brinde que a gente levanta quando a noite é boa.
+Eu já contei como cheguei lá. Contei do Halvar, que me olhou por um tempo que parecia um ano e disse só "ela fica". Contei da Svala, que me ensinou as runas e a faca de entalhe sem explicar duas vezes. Contei dos anos de frio, de fome, de aprender a remar e a segurar um machado.
 
-A sexta é ᛟ Othala. É a runa da família — do lar. Fica na viga central, onde ninguém toca. Othala é herança. É o que a gente carrega dos que vieram antes.
+O que eu não contei foi o resto.
 
-A sétima é ᛗ Mannaz. É a runa do eu. Fica no coração da casa — onde eu mesma me sento. Mannaz é o que sobra de mim quando a noite acaba. E é por ela que eu ainda estou aqui.
+No bando, tinha um homem. Não vou dizer o nome dele. Não porque ele não mereça ser lembrado — mas porque o nome dele é meu. É a única coisa que eu tenho que é só minha.
 
-Agora você já sabe as sete. Vai reconhecer elas quando aparecerem.
+Ele não era bonito. Não era gentil. Não era nada que vocês chamariam de herói. Era um homem quieto, com o olhar voltado para algum lugar que eu nunca alcancei. Falava pouco. Sorria menos. Lutava como quem já perdeu tudo e não tinha mais medo de nada.
 
-Senta. A casa é sua.`,
+Ninguém no bando entendia ele. Eu também não entendia.
+
+Mas a gente se reconheceu.
+
+Não foi num momento bonito. Foi no meio de uma festa, depois de uma batalha, com tambores e fogo e gente gritando. Eu olhei pra ele. Ele olhou pra mim. Ficou assim. Nada mais. E naquele olhar a gente já sabia.
+
+Vocês sabem como é isso, né? Quando alguém te olha e não precisa dizer nada porque você já entendeu tudo.
+
+A gente começou a lutar junto. Não como quem protege. Como quem confia. Ele segurava um flanco, eu segurava o outro. A gente não combinava nada. A gente já sabia.
+
+Foram anos. Anos de estrada, de batalha, de silêncio. Anos em que ele foi a única pessoa pra quem eu não precisava fingir nada. Nem força. Nem medo. Nem raiva. Nada.
+
+E depois, numa outra noite, numa outra fogueira, ele me deu uma coisa. Uma pulseira de bronze. Trançada à mão. Do jeito que a gente fazia quando queria dizer algo que a boca não dava conta.
+
+Na nossa tradição, uma pulseira entregue assim é uma promessa. É dizer "eu tô contigo, aconteça o que acontecer." É um juramento sem testemunha, sem deus, sem papel. Só entre duas pessoas.
+
+Eu carrego essa pulseira até hoje.
+
+E carrego o resto também.
+
+Depois do juramento, aconteceu uma coisa que eu ainda não conto. Se quer ouvir inteira, acende essa história. Se o fogo pegar, eu conto.
+
+A noite é longa. E eu tenho tempo.`,
     rodape: 'gravado na soleira, antes da primeira noite.',
     imagens: null, video: null, link: null, linkTexto: null, abas: null, audio: null
   },
