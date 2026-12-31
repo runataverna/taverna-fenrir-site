@@ -235,7 +235,96 @@
 
   
 
-<section id="salaSobreNova" style="display:none;min-height:100vh;padding:28px 16px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.88)),url(assets/img/sobre-antessala.webp) center/cover"><h2 style="text-align:center;color:#e8564a;letter-spacing:4px">SOBRE</h2><p>O que você vê aqui é só a porta. A Taverna Fenrir não é um site, perfil ou vídeos soltos. É universo dark fantasy nórdica transmídia livro jogo música histórias, cada porta mostrando o que outras escondem. Deuses cobram, juramentos pesam aço, Runa taberneira sobreviveu.</p><div style="display:grid;gap:16px"><article><img src="assets/img/sobre-livro-capa.jpg" style="width:100%;border-radius:14px"><h3>LIVRO 1 — A ORIGEM DE RUNA</h3><p>Ela enterrou família, aprendeu matar, construiu casa ninguém precisar matar. Antes bando, dentro bando humilhação evolução Ketil, olhar único dois mundos, pulseira nome guardado, nascimento Taverna. Trilogia Livro 2 deuses brincam destinos primórdios.</p><button onclick="alert('Contate-nos: captação e-mail bastidores exclusivo em breve.')">CONTATE-NOS — bastidores do livro</button></article><article><img src="assets/img/sobre-jogo-hela.webp" style="width:100%;border-radius:14px"><img src="assets/img/sobre-jogo-machado.webp" style="width:100%;border-radius:14px"><h3>JOGO</h3><p>Deuses jogadores intervêm testam apostam. Deckbuilder gratuito nove portas chefes runas. Continuação só descobre jogando primeira versão, surpreenda-se.</p><button onclick="alert('Contate-nos: PDF roteiro mini deck imagens exclusivas em breve.')">CONTATE-NOS — prévia do jogo</button></article><article><h3>MÚSICA</h3><p>Halvar visita taverna compomos. Todas músicas significado origem Taverna Fenrir.</p><audio controls src="assets/audio/previa-historia-de-runa-30s.mp3" onplay="document.querySelectorAll('audio').forEach(a=>{if(a!==this)a.volume=.05})" onpause="document.querySelectorAll('audio').forEach(a=>a.volume=.2)" onended="document.querySelectorAll('audio').forEach(a=>a.volume=.2)"></audio><p><a href="https://www.youtube.com/playlist?list=PLYtXIh2MSbP0" target="_blank">Ouvir Nine Doors YouTube</a></p><button onclick="alert('Contate-nos: futuros lançamentos Runa em breve.')">CONTATE-NOS — lançamentos</button></article><article><h3>HISTÓRIAS</h3><p>Primeira caneca casa. Escolha porta, leia, acenda runa.</p><button onclick="document.getElementById('gridPortas').scrollIntoView()">ESCOLHER PORTA</button></article><article><h3>APRENDA</h3><p>Universo pessoa celular teimosia. Método escrever imagem música site redes transmídia.</p><button onclick="alert('Contate-nos: PDF prévio método captação e-mail em breve.')">CONTATE-NOS — PDF método</button></article></div></section>
+<section id="salaSobreNova" style="display:none;min-height:100vh;padding:28px 16px 60px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.9)),url(assets/img/sobre-antessala.webp) center/cover">
+<style>#salaSobreNova p{line-height:1.75;font-size:1.05rem}#salaSobreNova h3{color:#c9a227;letter-spacing:3px}#salaSobreNova img{width:100%;border-radius:14px;margin:10px 0}</style>
+<div id="sobreAntessala">
+<h2 style="text-align:center;color:#e8564a;letter-spacing:5px">SOBRE</h2>
+<p>O que você vê aqui é só a porta.</p>
+<p>A Taverna Fenrir não é um site. Não é um perfil de rede social. Não são vídeos soltos de mitologia. É um universo de dark fantasy nórdica construído para ser vivido em várias formas ao mesmo tempo — livro, jogo, música e histórias. Isso tem nome: transmídia. A mesma história abrindo portas diferentes, e cada porta mostrando o que as outras escondem.</p>
+<p>Aqui os deuses não salvam ninguém. Eles cobram. Os juramentos pesam mais que aço. O inverno não perdoa. E no centro de tudo está Runa — não uma deusa, não uma heroína: uma taberneira que sobreviveu ao massacre da própria família, aprendeu a lutar, a remar e a ler as runas, e trocou a guerra pelo avental para manter aceso o último refúgio onde guerreiros cansados largam a arma na porta.</p>
+<p>O que você lê de graça neste site é o começo. O livro conta o que os contos só insinuam. O jogo deixa você atravessar as nove portas com as próprias mãos. A música canta o que a prosa não alcança. E se você também quer construir um mundo seu, a última porta desta sala é para você.</p>
+<p><strong>Nove portas. Nove mundos. Uma casa que não fecha. Escolha por onde entrar.</strong></p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="mostrarSobre('livro')">LIVRO<br><small>Toda história deixa uma cicatriz</small></button>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="mostrarSobre('jogo')">JOGO<br><small>Nove portas, nenhuma saída fácil</small></button>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="mostrarSobre('musica')">MÚSICA<br><small>Histórias cantadas</small></button>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="mostrarSobre('historias')">HISTÓRIAS<br><small>Escolha a porta, sente, ouça</small></button>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="mostrarSobre('aprenda')">APRENDA<br><small>Construa seu universo do zero</small></button>
+</div></div>
+
+<article id="sobre-livro" class="sobre-sub" style="display:none;background:rgba(10,6,4,.68);border:1px solid rgba(201,162,39,.55);border-radius:16px;padding:18px;backdrop-filter:blur(3px)">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre()">← ANTESALA</button>
+<img src="assets/img/sobre-livro-capa.jpg" alt="RUNA — Toda história deixa uma cicatriz">
+<h3>LIVRO 1 — A ORIGEM DE RUNA</h3>
+<p><strong>Ela enterrou a família. Aprendeu a matar. E construiu uma casa para ninguém mais precisar matar.</strong></p>
+<p>Você conhece a taberneira. Conhece a mulher atrás do balcão, a cicatriz no rosto, o pingente no peito e as histórias que ela conta quando o fogo está aceso. Mas você ainda não sabe como ela chegou até ali.</p>
+<p>O Livro 1 conta a origem de Runa em três tempos: antes do bando, dentro do bando e o nascimento da Taverna Fenrir — exatamente aquilo que os contos do site apenas insinuam.</p>
+<p>Antes do bando, havia uma criança de doze invernos escondida enquanto o fogo levava sua família. Havia fome, fuga, roubo e um homem sem uma orelha que olhou para ela, levou o dedo aos lábios e fez “shhh”, como quem guarda um segredo para cobrar depois.</p>
+<p>Quando o Bando do Lobo Cinzento a recolheu, Runa não foi recebida como guerreira. Foi recebida como peso. Como boca para alimentar. Como menina quebrada que precisava provar, todos os dias, que merecia continuar respirando entre homens feitos para a guerra.</p>
+<p>Ela foi humilhada. Testada. Empurrada para os trabalhos que ninguém queria. Aprendeu a limpar o que a batalha deixava para trás antes de aprender a empunhar o machado. Aprendeu a remar até as mãos sangrarem, a suportar o frio, a fome e o desprezo sem baixar os olhos. E foi assim que a menina que ninguém queria se tornou alguém que o bando passou a respeitar.</p>
+<p>Com Svala, aprendeu as runas que nunca eram explicadas duas vezes. Aprendeu que Algiz protege, mas Thurisaz destrói — e que toda runa poderosa cobra seu preço de quem ousa usá-la. Com Ketil e os outros parceiros de estrada, aprendeu o peso da lealdade, da confiança e da dívida que nasce quando alguém segura o teu flanco sem pedir nada em troca.</p>
+<p>Foi também nesse caminho que Runa adquiriu o olhar único: a capacidade de enxergar o que os outros não veem e perceber a ligação entre dois mundos que deveriam permanecer separados. Um dom para alguns. Uma maldição para quem precisa continuar vivendo entre os homens.</p>
+<p>No bando, ela também conheceu o amor, o juramento e a perda. Recebeu uma pulseira de bronze trançada à mão, entregue diante do fogo como promessa sem testemunha, sem deus e sem papel. E guardou um nome que até hoje é só dela.</p>
+<p>Então veio a decisão que mudou tudo: largar a guerra, trocar o machado pelo avental e abrir uma taverna no fim do mundo. Não por fraqueza. Não por medo. Mas porque Runa entendeu que sobreviver não bastava — alguém precisava manter uma porta aberta para os que voltavam quebrados da estrada.</p>
+<p>Assim nasceu a Taverna Fenrir: o refúgio onde guerreiros cansados largam a arma na entrada, bebem, ouvem histórias e tentam esquecer aquilo que fizeram para continuar vivos.</p>
+<p>Mas o passado não esquece. O homem sem orelha ainda procura a criança que poupou. A verdade que Runa enterrou continua respirando debaixo da casa que ela construiu. E, quando os deuses voltam a olhar para a taverna, a taberneira terá de escolher entre proteger o refúgio que criou ou encarar aquilo que passou a vida inteira evitando dizer.</p>
+<p>Dark fantasy nórdica adulta, com vingança, juramentos, lama, fome, fogo e deuses que usam pessoas como peças. Sem heróis de armadura brilhante. Sem deuses bonzinhos. Sem vitória sem preço.</p>
+<p>Este é o primeiro livro de uma trilogia. Aqui nasce Runa. No Livro 2, a história se abre para algo ainda maior: os deuses brincando com os destinos humanos desde os primórdios — e cobrando cada movimento no tabuleiro.</p>
+<p><strong>Livro 1 em reta final de revisão. Em breve, nesta mesa.</strong></p>
+<p>Quer saber mais sobre o livro e receber conteúdo exclusivo dos bastidores? Faz tua reserva ou deixa teu contato: quem estiver dentro fica sabendo primeiro, com recompensa.</p>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="alert('Contate-nos: captação de e-mail e bastidores exclusivos do livro em breve.')">CONTATE-NOS — bastidores do livro</button>
+</article>
+
+<article id="sobre-jogo" class="sobre-sub" style="display:none;background:rgba(10,6,4,.68);border:1px solid rgba(201,162,39,.55);border-radius:16px;padding:18px;backdrop-filter:blur(3px)">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre()">← ANTESALA</button>
+<img src="assets/img/sobre-jogo-hela.webp" alt="Hela">
+<img src="assets/img/sobre-jogo-machado.webp" alt="Runa com machado no gelo">
+<h3>JOGO / RPG</h3>
+<p><strong>E se os deuses não fossem heróis — mas jogadores?</strong></p>
+<p>Na Taverna Fenrir, os deuses do norte não descem para salvar os humanos. Eles intervêm. Testam. Apostam. Cada favor tem preço, cada milagre deixa uma conta, e cada vitória cobra algo que você não queria pagar.</p>
+<p>O jogo da Taverna Fenrir é um deckbuilder tático gratuito, direto no navegador, sem baixar nada: você é Runa e atravessa as Nove Portas de Yggdrasil para descobrir quem mandou queimar a casa dela. Cada porta é um reino, cada reino tem um chefe, cada chefe guarda uma pista — e uma runa que o fere, se você souber olhar.</p>
+<p>Você luta com runas na mão, gastando Vigor e lendo a intenção do chefe. Sinergia cheia chama quem luta ao seu lado. Ler os contos do site ajuda na travessia. E o jogo tem uma continuação que você só vai descobrir jogando a primeira versão — garanto: você vai se surpreender.</p>
+<p>Em construção. Grátis quando abrir. Prepare suas cartas — a noite é longa.</p>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="alert('Contate-nos: PDF com prévia do roteiro e mini deck de imagens exclusivas em breve.')">CONTATE-NOS — prévia do jogo</button>
+</article>
+
+<article id="sobre-musica" class="sobre-sub" style="display:none;background:rgba(10,6,4,.68);border:1px solid rgba(201,162,39,.55);border-radius:16px;padding:18px;backdrop-filter:blur(3px)">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre()">← ANTESALA</button>
+<h3>MÚSICA</h3>
+<p>Antes de serem lidas, as histórias do norte eram cantadas.</p>
+<p>Na Taverna Fenrir, continua assim. Halvar ainda me visita. Senta no canto de sempre, afina o alaúde, e a gente compõe até a vela baixar. Depois que você ler a história principal, vai entender por que ele volta. E por que algumas músicas só nascem quando ele está na casa.</p>
+<p>Cada música tem significado e origem dentro do universo Taverna Fenrir. Nenhuma é enfeite. O juramento sob a Yggdrasil, o lobo antes do tempo, a noite que não acaba, o fogo em Fenrir, a história da própria Runa — tudo nasceu de uma mesa, de uma perda ou de uma promessa feita diante do fogo.</p>
+<p>The Nine Doors — Songs from Taverna Fenrir, mais a canção do Yule, The Dead Take Their Seats, para as noites em que os mortos também têm lugar à mesa.</p>
+<p>Quem ouve a música entende a casa antes de ler a primeira página.</p>
+<p><strong>Prévia — A História de Runa</strong></p>
+<audio controls style="width:100%" src="assets/audio/previa-historia-de-runa-30s.mp3" onplay="document.querySelectorAll('audio').forEach(a=>{if(a!==this)a.volume=.05})" onpause="document.querySelectorAll('audio').forEach(a=>a.volume=.2)" onended="document.querySelectorAll('audio').forEach(a=>a.volume=.2)"></audio>
+<p><a href="https://www.youtube.com/playlist?list=PLYtXIh2MSbP0" target="_blank" rel="noopener">Ouvir The Nine Doors no YouTube</a></p>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="alert('Contate-nos: futuros lançamentos da Runa em breve.')">CONTATE-NOS — lançamentos</button>
+</article>
+
+<article id="sobre-historias" class="sobre-sub" style="display:none;background:rgba(10,6,4,.68);border:1px solid rgba(201,162,39,.55);border-radius:16px;padding:18px;backdrop-filter:blur(3px)">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre()">← ANTESALA</button>
+<h3>HISTÓRIAS</h3>
+<p><strong>A primeira caneca é por conta da casa.</strong></p>
+<p>Tudo neste site é grátis — e é só o começo. Contos de vingança e juramento, mitologia contada por quem viveu, curiosidades vikings que os livros de escola não contaram. Não precisa ler na ordem: a taverna tem fogo, cerveja e tempo. Escolha a porta, leia e acenda a runa no fim.</p>
+<p>Quem comenta LOBO nas redes recebe presente em PDF; quem faz reserva recebe bastidores, histórias exclusivas e lançamento primeiro; quem lê os contos chega ao jogo com elixir no bolso e ao livro já conhecendo a casa.</p>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre();document.getElementById('salaSobreNova').style.display='none';document.querySelectorAll('#hall,.hall,#gridPortas,.hero').forEach(e=>e.style.display='');document.getElementById('gridPortas').scrollIntoView()">ESCOLHER UMA PORTA</button>
+</article>
+
+<article id="sobre-aprenda" class="sobre-sub" style="display:none;background:rgba(10,6,4,.68);border:1px solid rgba(201,162,39,.55);border-radius:16px;padding:18px;backdrop-filter:blur(3px)">
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="voltarSobre()">← ANTESALA</button>
+<h3>APRENDA</h3>
+<p><strong>Um universo inteiro nasceu de uma pessoa, um celular e teimosia.</strong></p>
+<p>Livro, jogo, álbum, site, personagens com rosto próprio, histórias toda semana. Nada veio de editora, estúdio ou equipe. Veio de método: centenas de milhares de palavras de construção de mundo, bíblias visuais para a personagem nunca mudar de rosto, e um sistema para transformar ideia solta em obra transmídia.</p>
+<p>Na porta Aprenda, esse método vira ensino direto, sem enrolação de guru: escrever sem se perder, imagem com identidade, música do seu mundo, site e redes que vendem, transmídia na prática. Sem promessa de ficar rico — com o caminho real, erros incluídos.</p>
+<p>Primeiro material em preparação. Deixa teu contato e conta o que quer aprender primeiro: escrever, gerar imagem, fazer música ou divulgar. Quem entrar recebe um PDF prévio do método.</p>
+<button style="background:rgba(10,6,4,.82);color:#e8d5a0;border:1px solid #c9a227;border-radius:12px;padding:14px 18px;font-family:inherit;letter-spacing:2px;cursor:pointer" onclick="alert('Contate-nos: PDF prévio do método e captação de e-mail em breve.')">CONTATE-NOS — PDF do método</button>
+</article>
+<script>
+function mostrarSobre(id){document.getElementById('sobreAntessala').style.display='none';document.querySelectorAll('.sobre-sub').forEach(e=>e.style.display='none');document.getElementById('sobre-'+id).style.display='block';window.scrollTo(0,0);}
+function voltarSobre(){document.querySelectorAll('.sobre-sub').forEach(e=>e.style.display='none');document.getElementById('sobreAntessala').style.display='block';window.scrollTo(0,0);}
+</script>
+</section>
 <!-- FOOTER GERAL -->
   <footer class="footer-geral" id="footerGeral">
 
