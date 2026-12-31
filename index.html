@@ -70,12 +70,7 @@
 <div id="app">
 
   <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
-    <button class="btn-voltar" id="btnVoltar" onclick="Taverna.voltarAoHall()">← Salão</button>
-    <div class="navbar-brand" onclick="Taverna.voltarAoHall()">TAVERNA FENRIR</div>
-    <button class="menu-toggle" onclick="Taverna.toggleMenu()" aria-label="Menu">☰</button>
-    <div class="menu-lista" id="menuLista"></div>
-  </nav>
+  <nav class="navbar cabecalho-novo" id="navbar"><img class="selo-cabecalho" src="assets/img/selo-taverna-cabecalho.jpg" alt="Selo Taverna Fenrir"><div class="navbar-brand" onclick="Taverna.voltarAoHall()">TAVERNA FENRIR</div><div class="menu-cabecalho"><button onclick="Taverna.voltarAoHall()">INÍCIO</button><button onclick="Taverna.irParaPortal('sobre')">SOBRE</button><button onclick="Taverna.irParaPortal('arte')">GALERIA</button><button class="btn-login-cabecalho" onclick="alert('Deixa teu nome na mesa. História nova, PDF no teu e-mail. Em breve.')">LOGIN</button></div><div class="menu-lista" id="menuLista"></div></nav>
 
   <!-- HALL -->
   <section class="hall" id="hall">
