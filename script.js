@@ -270,9 +270,8 @@ const Taverna = (() => {
       btn.innerHTML = `
         <img class="porta-img" src="assets/img/${p.img}" alt="">
         <span class="porta-num">${i+1}</span>
-        <h3>${p.titulo}</h3>
         <span class="porta-texto">
-          <span class="porta-tag">${p.tag}</span>
+          <span class="porta-titulo">${p.titulo}</span>
           <p>${p.desc}</p>
           <span class="seta">ENTRAR →</span>
         </span>`;

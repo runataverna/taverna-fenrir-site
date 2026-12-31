@@ -2175,6 +2175,9 @@ body {
 @media (prefers-reduced-motion: reduce) { .porta::after { animation: none; } }
 
 /* STEP 2.5 */
-.porta-num{left:10px!important;top:10px!important;right:auto!important;transform:none!important}
-.porta h3{position:absolute;top:10px;right:10px;text-align:right;text-transform:uppercase;letter-spacing:1px;max-width:65%}
-.porta-texto{padding-top:56px}
+.porta-num{right:10px!important;top:10px!important;left:auto!important;transform:none!important}
+
+.porta-texto{padding-top:44px}
+
+.porta-titulo{display:block;font-family:Cinzel,serif;font-size:1.15rem;text-transform:uppercase;letter-spacing:1px;text-align:center;opacity:.92;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.porta.runa-contos .porta-titulo{color:#FFC94D}.porta.runa-sobre .porta-titulo{color:#e8d5a0}.porta.runa-universo .porta-titulo{color:#e8564a}.porta.runa-mitologia .porta-titulo{color:#d4915a}.porta.runa-aneis .porta-titulo{color:#c9a227}.porta.runa-facas .porta-titulo{color:#7ec9a3}.porta.runa-casacos .porta-titulo{color:#7DE2FF}.porta.runa-heavymetal .porta-titulo{color:#7ec9a3}.porta.runa-arte .porta-titulo{color:#00E5FF}
