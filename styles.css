@@ -2189,3 +2189,4 @@ body {
 .selo-cabecalho{width:72px;height:72px}
 body,#app,.hall{background:#1a120b url('assets/img/textura-madeira-queimada.jpg') center/cover fixed}.cabecalho-novo{background:rgba(20,13,8,.82) url('assets/img/textura-madeira-queimada.jpg') center/cover}
 .hero-titulo-slogan{background:linear-gradient(rgba(5,13,20,.35),rgba(5,13,20,.55)),url('assets/img/aurora-hero.jpg') center/cover!important}
+.hall{position:relative}.hall::before{content:'';position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(circle,#ffb347 1px,transparent 2px),radial-gradient(circle,#ff7b2f 1px,transparent 2px);background-size:140px 200px,200px 280px;animation:faiscas 11s linear infinite;opacity:.55;z-index:5}@keyframes faiscas{from{background-position:0 100%,50px 100%}to{background-position:140px 0,250px 0}}
