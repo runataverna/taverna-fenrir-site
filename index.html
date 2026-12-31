@@ -70,7 +70,7 @@
 <div id="app">
 
   <!-- NAVBAR -->
-  <nav class="navbar cabecalho-novo" id="navbar"><img class="selo-cabecalho" src="assets/img/selo-taverna-cabecalho.jpg" alt="Selo Taverna Fenrir"><div class="menu-cabecalho"><button onclick="Taverna.voltarAoHall()">INÍCIO</button><button onclick="document.getElementById('salaSobreNova').style.display='block';document.getElementById('salaSobreNova').scrollIntoView()" class="btn-sobre-vermelho">SOBRE</button><button onclick="Taverna.irParaPortal('arte')">GALERIA</button><button class="btn-login-cabecalho" onclick="alert('Deixa teu nome na mesa. História nova, PDF no teu e-mail. Em breve.')">FAZER RESERVA</button></div><div class="menu-lista" id="menuLista"></div></nav>
+  <nav class="navbar cabecalho-novo" id="navbar"><img class="selo-cabecalho" src="assets/img/selo-taverna-cabecalho.jpg" alt="Selo Taverna Fenrir"><div class="menu-cabecalho"><button onclick="Taverna.voltarAoHall()">INÍCIO</button><button onclick="document.querySelectorAll('#hall,.hall,#gridPortas,.hero').forEach(e=>e.style.display='none');document.getElementById('salaSobreNova').style.display='block';window.scrollTo(0,0)" class="btn-sobre-vermelho">SOBRE</button><button onclick="Taverna.irParaPortal('arte')">GALERIA</button><button class="btn-login-cabecalho" onclick="alert('Deixa teu nome na mesa. História nova, PDF no teu e-mail. Em breve.')">FAZER RESERVA</button></div><div class="menu-lista" id="menuLista"></div></nav>
 
   <!-- HALL -->
   <section class="hall" id="hall">
