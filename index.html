@@ -70,7 +70,7 @@
 <div id="app">
 
   <!-- NAVBAR -->
-  <nav class="navbar cabecalho-novo" id="navbar"><img class="selo-cabecalho" src="assets/img/selo-taverna-cabecalho.jpg" alt="Selo Taverna Fenrir"><div class="menu-cabecalho"><button onclick="Taverna.voltarAoHall()">INÍCIO</button><button onclick="document.getElementById('abaSobre').scrollIntoView({behavior:'smooth'})" class="btn-sobre-vermelho">SOBRE</button><button onclick="Taverna.irParaPortal('arte')">GALERIA</button><button class="btn-login-cabecalho" onclick="alert('Deixa teu nome na mesa. História nova, PDF no teu e-mail. Em breve.')">FAZER RESERVA</button></div><div class="menu-lista" id="menuLista"></div></nav>
+  <nav class="navbar cabecalho-novo" id="navbar"><img class="selo-cabecalho" src="assets/img/selo-taverna-cabecalho.jpg" alt="Selo Taverna Fenrir"><div class="menu-cabecalho"><button onclick="Taverna.voltarAoHall()">INÍCIO</button><button onclick="document.getElementById('salaSobreNova').style.display='block';document.getElementById('salaSobreNova').scrollIntoView()" class="btn-sobre-vermelho">SOBRE</button><button onclick="Taverna.irParaPortal('arte')">GALERIA</button><button class="btn-login-cabecalho" onclick="alert('Deixa teu nome na mesa. História nova, PDF no teu e-mail. Em breve.')">FAZER RESERVA</button></div><div class="menu-lista" id="menuLista"></div></nav>
 
   <!-- HALL -->
   <section class="hall" id="hall">
@@ -233,7 +233,8 @@
     <div id="arteCarrossel"></div>
   </section>
 
-  <section id="abaSobre" style="margin:28px 14px;padding:22px;border:2px solid rgba(232,86,74,.85);border-radius:16px;background:rgba(10,6,4,.72);backdrop-filter:blur(3px)"><h2 style="text-align:center;color:#e8d5a0;letter-spacing:3px">SOBRE</h2><p style="text-align:center;color:#ddd">Taverna Fenrir é um universo transmídia de dark fantasy nórdica em construção. Livro, música, jogo e histórias nascem do mesmo fogo. Nove portas, nove mundos, uma taberneira que sobreviveu.</p><div style="display:grid;gap:14px"><article><h3 style="color:#FFC94D">Livro</h3><p>Prefácio em breve. A história da taberneira sobrevivente, do bando do Lobo Cinzento à porta que ela ainda não abre.</p></article><article><h3 style="color:#7DE2FF">Música</h3><p><a href="https://www.youtube.com/playlist?list=PLYtXIh2MSbP0" target="_blank" style="color:#7DE2FF">Ouvir a playlist da Taverna Fenrir</a></p></article><article><h3 style="color:#e8564a">Jogo</h3><p>Prefácio do roteiro em breve. Nove portas, nove mundos. Hela espera do outro lado.</p></article><article><h3 style="color:#7ec9a3">Histórias</h3><p><a href="#gridPortas" style="color:#7ec9a3">Escolher uma porta e entrar</a></p></article></div></section>
+  
+<section id="salaSobreNova" style="display:none;margin:28px 14px;padding:22px;background:rgba(10,6,4,.72)"><h2 style="text-align:center;color:#e8564a;letter-spacing:4px">SOBRE</h2><p style="text-align:center">Taverna Fenrir é um universo transmídia de dark fantasy nórdica em construção. Livro, música, jogo e histórias nascem do mesmo fogo.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><button onclick="alert('Livro: prefácio em breve, sem spoiler.')">LIVRO</button><button onclick="window.open('https://www.youtube.com/playlist?list=PLYtXIh2MSbP0','_blank')">MÚSICA</button><button onclick="alert('Jogo em construção. Nove portas, nove mundos. Hela espera.')">JOGO</button><button onclick="document.getElementById('gridPortas').scrollIntoView()">HISTÓRIAS</button></div></section>
 <!-- FOOTER GERAL -->
   <footer class="footer-geral" id="footerGeral">
 
